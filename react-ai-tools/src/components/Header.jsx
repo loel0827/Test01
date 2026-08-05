@@ -14,7 +14,7 @@ export function Header({
       <div className="site-header__brand">
         <Logo />
         <div>
-          <h1 className="site-header__title">AI Tools Directory</h1>
+          <h1 className="site-header__title">AI tools</h1>
           <p className="site-header__subtitle">생성형 AI 도구 모음</p>
         </div>
       </div>
