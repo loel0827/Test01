@@ -1,0 +1,11 @@
+---
+description: Local work path vs GitHub remote
+alwaysApply: true
+---
+
+# Work path
+
+- Local Windows work directory: `G:\새 폴더\project\test`
+- Git remote for finished work: `https://github.com/loel0827/Test01.git`
+
+When guiding local Windows workflows, use that folder for edits and `깃허브에올리기.bat` / `scripts/finish-and-push.ps1` to commit and push to the existing GitHub repo. Cloud agents continue to work from the GitHub clone and push branches/PRs as usual.
